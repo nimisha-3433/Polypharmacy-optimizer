@@ -1,6 +1,6 @@
 # PharmaDoc: Offline Reinforcement Learning for ICU Polypharmacy 
 
-## 1. A Brief of the Project
+## 1.Project Brief
 
 PharmaDoc is an algorithmic framework that models patient treatment as a Markov Decision Process. Instead of relying on a live environment (which is impossible and unethical for training with real patients), the model learns strictly from a fixed, offline dataset of past clinical decisions.
 
